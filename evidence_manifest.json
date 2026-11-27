@@ -1,0 +1,44 @@
+{
+  "note": 32,
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "bare-hand usable time 51.9% (week 1, 10.35 h) and 50.4% (week 2, 8.14 h); 9 days 51.3%, 9.48 h",
+      "status": "Measured",
+      "evidence": [
+        "assets/tables/bare_week1_vs_week2.csv"
+      ]
+    },
+    {
+      "id": "C2",
+      "claim": "week 2 minus week 1 usable: −1.5 pp, 90% range −4.6 to +1.7 (days resampled), permutation p 0.52",
+      "status": "Measured",
+      "evidence": [
+        "assets/tables/week_difference_bootstrap.csv"
+      ]
+    },
+    {
+      "id": "C3",
+      "claim": "single bare-hand days 46.2–55.5% usable, SD 3.1 pp; nitrile week 8.8% between the bare weeks",
+      "status": "Measured",
+      "evidence": [
+        "assets/tables/qc_by_day_19days.csv",
+        "assets/tables/bare_trend.csv",
+        "assets/tables/qc_by_period.csv"
+      ]
+    }
+  ],
+  "inputs": {
+    "environment": {
+      "python": "3.12 (QC pass on Windows) / 3.13 (analysis)",
+      "numpy": "2.x",
+      "pandas": "2.x",
+      "opencv-python": "4.x",
+      "mediapipe": "0.10.14 (Hands, default model)",
+      "matplotlib": "3.x",
+      "os": "Windows 11 + Linux x86_64 (CPU only)",
+      "analysis_date": "2026-11-28"
+    },
+    "recording": "19 working days 2026-11-01..25 (39.9 h) of one produce-portioning site, R8 stereo+IMU unit CCC4B2D9B5EA; per-second table for 11-22..25 included, 11-01..19 in Field Note #30"
+  }
+}
